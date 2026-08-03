@@ -1,0 +1,38 @@
+/.vs/
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+
+# Visual Studio / Rider user files
+*.VC.db
+*.VC.opendb
+*.opensdf
+*.sdf
+*.sln.DotSettings.user
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# Generated IDE/project files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Local editor and workspace settings
+.DS_Store
+Thumbs.db
+.idea/
+
+# Unreal per-user content and collections
+/Content/Developers/
+/Content/Collections/
+
+# Local logs and reports
+*.log
+*.pid
+*.stackdump
+/Docs/TestReports/*
+!/Docs/TestReports/.gitkeep

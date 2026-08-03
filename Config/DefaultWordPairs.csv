@@ -1,0 +1,4 @@
+Name,PairId,Category,NormalWord,LiarWord,Difficulty,MinPlayers,bEnabled
+place_001,place_001,장소,교실,도서관,Easy,4,true
+food_001,food_001,음식,식탁,카페,Easy,4,true
+job_001,job_001,직업,의사,간호사,Easy,4,true
